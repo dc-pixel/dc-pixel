@@ -20,7 +20,7 @@
 
 <br/><br/>
 
-<a href="#projects">
+<a href="https://dc-pixel.github.io/PORTFOLIO/">
   <img src="https://img.shields.io/badge/PORTFOLIO-Explore%20Projects-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"/>
 </a>
 <a href="https://in.linkedin.com/in/dev-pratap-singh-44ba38270">
