@@ -1,267 +1,427 @@
 <div align="center">
 
-<!-- ===================== ANIMATED HEADER ===================== -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312e81,50:6d28d9,100:7c3aed&height=220&section=header&text=DEV%20PRATAP%20SINGH&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Salesforce%20Administrator%20%7C%20Software%20Engineer&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
+<!--                    ANIMATED HEADER / HERO                       -->
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=850&lines=Salesforce+Administrator;Software+Engineer;Backend+%7C+REST+APIs+%7C+SQL;Java+%7C+C%2B%2B+%7C+Data+Structures+%26+Algorithms;Building+maintainable+and+scalable+software" alt="Typing SVG" />
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=DEV%20PRATAP%20SINGH&fontSize=42&fontColor=FFFFFF&fontAlignY=38&animation=twinkling&gradient=0,1B103A,3B1D68,6D28D9,4C1D95" width="100%" alt="Dev Pratap Singh"/>
+
+<a href="#about">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=760&lines=Software+Engineer;Backend+%7C+Full-Stack+Developer;RESTful+APIs+%7C+SQL+%7C+Java+%7C+C%2B%2B;AI%2FGenAI+%7C+RAG+%7C+LLM+Integration;Building+maintainable+and+scalable+systems" alt="Typing SVG"/>
 </a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/🎓%20B.E.%20Computer%20Science-Chandigarh%20University-4F46E5?style=for-the-badge&labelColor=111827" />
-<img src="https://img.shields.io/badge/📊%20CGPA-7.52%2F10-7C3AED?style=for-the-badge&labelColor=111827" />
-<img src="https://img.shields.io/badge/📍%20Noida%2C%20India-Open%20to%20Relocate-6D28D9?style=for-the-badge&labelColor=111827" />
+<img src="https://img.shields.io/badge/🎓%20B.E.%20Computer%20Science-Chandigarh%20University-6D28D9?style=for-the-badge&labelColor=17122B" alt="B.E. Computer Science"/>
+<img src="https://img.shields.io/badge/📊%20CGPA-7.52%20%2F%2010-7C3AED?style=for-the-badge&labelColor=17122B" alt="CGPA"/>
+<img src="https://img.shields.io/badge/📍%20Noida%2C%20India-Open%20to%20Relocate-A855F7?style=for-the-badge&labelColor=17122B" alt="Location"/>
 
 <br/><br/>
 
-<!-- Portfolio / LinkedIn buttons are intentionally rendered as premium badges.
-     Add the actual destination URLs when those profile URLs are available. -->
-
-<img src="https://img.shields.io/badge/🌐%20Portfolio-Visit%20Profile-7C3AED?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/💼%20LinkedIn-Connect-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white" />
-
-</div>
-
----
-
-# 👋 About Me
-
-I am a **Salesforce Administrator / Software Engineer** with a strong foundation in backend development, RESTful APIs, SQL, Java, C++, and Data Structures & Algorithms.
-
-My engineering background includes relational database design, normalization, indexing, JOIN-based query optimization, OOP, API integration, authentication, and scalable application development.
-
-I enjoy building **maintainable software systems**, solving technical problems, optimizing application performance, and working with modern cloud and enterprise technologies.
-
-> **Engineering mindset:** Build clean. Solve systematically. Optimize continuously.
-
----
-
-# ⚡ Core Competencies
-
-<div align="center">
-
-| Domain | Skills |
-|:---|:---|
-| ☁️ **Salesforce** | Salesforce Administration |
-| 💻 **Programming** | Java · C++ · JavaScript · SQL |
-| 🌐 **Frontend** | React.js · Next.js · HTML · CSS |
-| ⚙️ **Backend** | Node.js · Express.js · RESTful APIs · JSON · JWT · Authentication |
-| 🗄️ **Databases** | MySQL · Relational Databases · DBMS · Normalization · Indexing · JOINs · Query Optimization |
-| 🧠 **DSA** | Data Structures · Algorithms · Trie · Sorting · Searching · Time & Space Complexity |
-| 🤖 **AI / GenAI** | LLM Integration · RAG · Embeddings · AI-Powered Resume Analysis · AI Interview Evaluation |
-| 🧩 **Engineering** | OOP · Pointers · Memory Management · Exception Handling · Modular Design |
-| 🛠️ **Tools** | Git · GitHub · VS Code · CI/CD |
+<a href="#projects">
+  <img src="https://img.shields.io/badge/PORTFOLIO-Explore%20Projects-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"/>
+</a>
+<a href="https://in.linkedin.com/in/dev-pratap-singh-44ba38270">
+  <img src="https://img.shields.io/badge/LINKEDIN-Connect-5B21B6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
 
 </div>
-
----
-
-# 🧰 Technology Stack
-
-<div align="center">
-
-### Languages
-
-<img src="https://skillicons.dev/icons?i=java,cpp,js,sql&theme=dark" />
-
-### Frontend
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css&theme=dark" />
-
-### Backend & APIs
-
-<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" />
-
-### Databases & Developer Tools
-
-<img src="https://skillicons.dev/icons?i=mysql,postgresql,git,github,vscode&theme=dark" />
-
-</div>
-
----
-
-# 💼 Professional Experience
-
-<details>
-<summary><b>Frontend Developer Intern — ThinkNEXT Technologies Pvt. Ltd.</b> · May 2024 – June 2024</summary>
 
 <br/>
 
-📍 **Mohali, India**
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
-- Integrated responsive UI components with RESTful backend APIs to enable reliable data exchange and end-to-end feature delivery.
-- Troubleshot and resolved API interaction and performance issues to improve interface responsiveness and data reliability.
-- Collaborated through Git workflows to integrate backend endpoints with frontend features alongside cross-functional team members.
+<!--                         ABOUT                                  -->
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
+01 — About Me
+
+<table>
+<tr>
+<td width="58%" valign="top">
+
+Software Engineer • Backend • Full-Stack
+
+I am a Software Engineer focused on backend development, RESTful APIs, SQL, MySQL, Java, C++, and Data Structures & Algorithms.
+
+My engineering approach centers on building maintainable, efficient, and scalable software systems, with practical experience in relational database design, normalization, indexing, JOIN-based query optimization, OOP, authentication, and API integration.
+
+I also work with AI/GenAI capabilities, including LLM integration, RAG, embeddings, AI-powered resume analysis, and interview evaluation.
+
+</td>
+<td width="42%" valign="top">
+
+Engineering Focus
+
+Backend Systems       ████████████████████
+REST APIs             ███████████████████░
+SQL / Databases       ███████████████████░
+DSA / Problem Solving ██████████████████░░
+Java / C++            ██████████████████░░
+AI / GenAI            ████████████████░░░░
+Frontend               ███████████████░░░░░
+DevOps / CI-CD         ██████████████░░░░░░
+
+</td>
+</tr>
+</table>
+
+02 — Technical Arsenal
+
+Languages
+
+<p>
+<img src="https://img.shields.io/badge/C%2B%2B-1F1B2E?style=for-the-badge&logo=cplusplus&logoColor=A78BFA"/>
+<img src="https://img.shields.io/badge/Java-1F1B2E?style=for-the-badge&logo=openjdk&logoColor=A78BFA"/>
+<img src="https://img.shields.io/badge/JavaScript-1F1B2E?style=for-the-badge&logo=javascript&logoColor=FACC15"/>
+<img src="https://img.shields.io/badge/SQL-1F1B2E?style=for-the-badge&logo=mysql&logoColor=A78BFA"/>
+</p>
+
+Frontend
+
+<p>
+<img src="https://img.shields.io/badge/React.js-1F1B2E?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Next.js-1F1B2E?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/HTML5-1F1B2E?style=for-the-badge&logo=html5&logoColor=F97316"/>
+<img src="https://img.shields.io/badge/CSS3-1F1B2E?style=for-the-badge&logo=css3&logoColor=38BDF8"/>
+</p>
+
+Backend & APIs
+
+<p>
+<img src="https://img.shields.io/badge/Node.js-1F1B2E?style=for-the-badge&logo=nodedotjs&logoColor=86EFAC"/>
+<img src="https://img.shields.io/badge/Express.js-1F1B2E?style=for-the-badge&logo=express&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/RESTful%20APIs-1F1B2E?style=for-the-badge&logo=fastapi&logoColor=A78BFA"/>
+<img src="https://img.shields.io/badge/JSON-1F1B2E?style=for-the-badge&logo=json&logoColor=FACC15"/>
+<img src="https://img.shields.io/badge/JWT%20%7C%20Authentication-1F1B2E?style=for-the-badge&logo=jsonwebtokens&logoColor=A78BFA"/>
+</p>
+
+Databases & Data Engineering
+
+<p>
+<img src="https://img.shields.io/badge/MySQL-1F1B2E?style=for-the-badge&logo=mysql&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/Relational%20Database-1F1B2E?style=for-the-badge&logo=databricks&logoColor=A78BFA"/>
+<img src="https://img.shields.io/badge/DBMS-1F1B2E?style=for-the-badge&logo=postgresql&logoColor=A78BFA"/>
+<img src="https://img.shields.io/badge/Normalization-1F1B2E?style=for-the-badge&logo=database&logoColor=A78BFA"/>
+<img src="https://img.shields.io/badge/Indexing%20%7C%20JOINs-1F1B2E?style=for-the-badge&logo=mysql&logoColor=A78BFA"/>
+</p>
+
+AI / GenAI
+
+<p>
+<img src="https://img.shields.io/badge/LLM%20Integration-1F1B2E?style=for-the-badge&logo=openai&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/RAG-1F1B2E?style=for-the-badge&logo=googlegemini&logoColor=A78BFA"/>
+<img src="https://img.shields.io/badge/Embeddings-1F1B2E?style=for-the-badge&logo=googlecloud&logoColor=A78BFA"/>
+<img src="https://img.shields.io/badge/AI%20Resume%20Analysis-1F1B2E?style=for-the-badge&logo=googlesheets&logoColor=A78BFA"/>
+<img src="https://img.shields.io/badge/AI%20Interview%20Evaluation-1F1B2E?style=for-the-badge&logo=googlemeet&logoColor=A78BFA"/>
+</p>
+
+Engineering & DevOps
+
+<p>
+<img src="https://img.shields.io/badge/Git-1F1B2E?style=for-the-badge&logo=git&logoColor=F97316"/>
+<img src="https://img.shields.io/badge/GitHub-1F1B2E?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/VS%20Code-1F1B2E?style=for-the-badge&logo=visualstudiocode&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/CI%2FCD-1F1B2E?style=for-the-badge&logo=githubactions&logoColor=A78BFA"/>
+</p>
+
+03 — Professional Experience
+
+<details open>
+<summary><strong>Frontend Developer Intern · ThinkNEXT Technologies Pvt. Ltd.</strong></summary>
+
+<br/>
+
+Mohali, India · May 2024 – June 2024
+
+Area
+
+Contribution
+
+API Integration
+
+Integrated responsive UI components with RESTful backend APIs for reliable data exchange and end-to-end feature delivery.
+
+Performance
+
+Troubleshot API interaction and performance issues to improve interface responsiveness and data reliability.
+
+Collaboration
+
+Used Git workflows to integrate backend endpoints with frontend features alongside cross-functional team members.
 
 </details>
 
----
+04 — Projects
 
-# 🚀 Featured Projects
+<a id="projects"></a>
 
-<details>
-<summary><b>🤖 HireMate AI — Full-Stack Recruitment & Interview Platform</b></summary>
+<details open>
+<summary><strong>🚀 HireMate AI — Full-Stack Recruitment & Interview Platform</strong></summary>
 
 <br/>
 
-**Tech Stack:** `Next.js` · `Node.js` · `PostgreSQL` · `JWT` · `RBAC` · `REST APIs` · `LLM` · `RAG` · `Embeddings`
+Stack: Next.js Node.js PostgreSQL JWT RBAC REST APIs LLM RAG Embeddings
 
-- Developed a full-stack recruitment platform supporting resume management, job applications, candidate profiles, and recruiter workflows.
-- Implemented secure authentication and role-based access control for candidate and recruiter operations through RESTful APIs.
-- Integrated AI-powered resume analysis, job matching, and interview evaluation to generate candidate skill and performance insights.
+System Scope
+
+Developed a full-stack recruitment platform supporting resume management, job applications, candidate profiles, and recruiter workflows.
+
+Implemented secure authentication and role-based access control for candidate and recruiter operations through RESTful APIs.
+
+Integrated AI-powered resume analysis, job matching, and interview evaluation to generate candidate skill and performance insights.
+
+Engineering Highlights
+
+Frontend       → Next.js
+Backend        → Node.js
+API Layer      → REST APIs
+Authentication → JWT
+Authorization  → RBAC
+Database       → PostgreSQL
+AI Layer       → LLM + RAG + Embeddings
 
 </details>
 
+<br/>
+
 <details>
-<summary><b>🗄️ Student Result Analysis System</b></summary>
+<summary><strong>📊 Student Result Analysis System</strong></summary>
 
 <br/>
 
-**Tech Stack:** `MySQL` · `SQL` · `Relational Schema Design` · `Indexing` · `Query Optimization`
+Stack: MySQL SQL Relational Schema Design Indexing JOINs Query Optimization
 
-- Designed a normalized relational schema modeling students, courses, and scores.
-- Optimized data retrieval with targeted indexes and JOIN-based query tuning to improve report-generation efficiency.
-- Produced aggregated analytical reports for academic performance insights.
+Engineering Highlights
+
+Designed a normalized relational schema modeling students, courses, and scores.
+
+Optimized data retrieval using targeted indexes and JOIN-based query tuning.
+
+Produced aggregated analytical reports for performance insights.
 
 </details>
 
+<br/>
+
 <details>
-<summary><b>📚 Library Management System</b></summary>
+<summary><strong>📚 Library Management System</strong></summary>
 
 <br/>
 
-**Tech Stack:** `Java` · `OOP` · `Persistence` · `Relational Database Design`
+Stack: Java OOP Persistence Relational DB Design
 
-- Designed a modular application structure using OOP principles for clear separation of concerns.
-- Implemented record tracking and availability operations for checkouts, returns, and inventory state.
-- Maintained data consistency and straightforward extensibility for features such as user accounts and cataloging.
+Engineering Highlights
+
+Designed a modular application structure using OOP principles for clear separation of concerns.
+
+Implemented record tracking and availability operations for checkouts, returns, and inventory state.
+
+Maintained data consistency while keeping the architecture extensible for user accounts and cataloging.
 
 </details>
 
----
+05 — Core Engineering Competencies
 
-# 🧠 Engineering Focus
+<table>
+<tr>
+<td width="50%" valign="top">
 
-```text
-Salesforce Administration
-        ↓
-Enterprise Application Understanding
-        ↓
-Backend & REST API Engineering
-        ↓
-Database Design & SQL Optimization
-        ↓
-Data Structures & Algorithms
-        ↓
-Scalable & Maintainable Software
-```
+Backend Engineering
 
----
+RESTful API design
 
-# 🎓 Education
+API integration
+
+Authentication & JWT
+
+Role-Based Access Control
+
+JSON-based communication
+
+Modular architecture
+
+Scalable application development
+
+</td>
+<td width="50%" valign="top">
+
+Database Engineering
+
+Relational schema design
+
+Normalization
+
+Indexing
+
+JOIN optimization
+
+SQL aggregation
+
+Query optimization
+
+DBMS fundamentals
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+Computer Science
+
+Data Structures
+
+Algorithms
+
+Trie
+
+Sorting & Searching
+
+Time & Space Complexity
+
+Object-Oriented Programming
+
+Pointers & Memory Management
+
+Exception Handling
+
+</td>
+<td width="50%" valign="top">
+
+AI / GenAI
+
+LLM integration
+
+Retrieval-Augmented Generation
+
+Embeddings
+
+AI-powered resume analysis
+
+AI interview evaluation
+
+AI-assisted candidate insights
+
+</td>
+</tr>
+</table>
+
+06 — Education
+
+Institution
+
+Qualification
+
+Period
+
+Result
+
+Chandigarh University, Punjab
+
+Bachelor of Engineering — Computer Science
+
+Aug 2022 – May 2026
+
+CGPA: 7.52 / 10
+
+L.R.S. Academy
+
+Class XII — P.C.M.
+
+2021 – 2022
+
+GPA: 9.13 / 10
+
+L.R.S. Academy
+
+Class X
+
+2019 – 2020
+
+GPA: 8.7 / 10
+
+07 — Engineering Philosophy
 
 <div align="center">
 
-| Qualification | Institution | Period | Result |
-|:---|:---|:---:|:---:|
-| **B.E. — Computer Science** | Chandigarh University, Punjab | Aug 2022 – May 2026 | **CGPA: 7.52 / 10** |
-| **Class XII — P.C.M.** | L.R.S. Academy | 2021 – 2022 | **GPA: 9.13 / 10** |
-| **Class X** | L.R.S. Academy | 2019 – 2020 | **GPA: 8.7 / 10** |
-
-</div>
-
----
-
-# 📈 GitHub Analytics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=E5E7EB" />
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&langs_count=8&bg_color=0D1117&title_color=A78BFA&text_color=E5E7EB" />
-
-</div>
+Design for clarity. Build for scale. Optimize with evidence.
 
 <br/>
 
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=E5E7EB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" />
-
-</div>
-
----
-
-# 🐍 Contribution Graph
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/ashutosh00710/github-readme-activity-graph/master/images/graph.svg" alt="GitHub Contribution Activity Graph" />
+<img src="https://img.shields.io/badge/01-Understand%20the%20Problem-4C1D95?style=for-the-badge&labelColor=17122B"/>
+<img src="https://img.shields.io/badge/02-Design%20the%20System-5B21B6?style=for-the-badge&labelColor=17122B"/>
+<img src="https://img.shields.io/badge/03-Implement%20Cleanly-6D28D9?style=for-the-badge&labelColor=17122B"/>
+<img src="https://img.shields.io/badge/04-Measure%20Performance-7C3AED?style=for-the-badge&labelColor=17122B"/>
+<img src="https://img.shields.io/badge/05-Iterate%20%26%20Scale-A855F7?style=for-the-badge&labelColor=17122B"/>
 
 </div>
 
----
-
-# 📊 GitHub Activity
+08 — GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_GITHUB_USERNAME&theme=github_dark" />
+<table>
+<tr>
+<td align="center" width="33%">
+
+ENGINEERING PROFILE
+
+<br/>
+
+Backend • APIs • SQL<br/>Java • C++ • DSA
+
+</td>
+<td align="center" width="33%">
+
+SYSTEM FOCUS
+
+<br/>
+
+Maintainability<br/>Performance • Scalability
+
+</td>
+<td align="center" width="33%">
+
+AI / GENAI
+
+<br/>
+
+LLMs • RAG<br/>Embeddings • AI Evaluation
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+GitHub-specific statistics and contribution widgets are intentionally not bound to an unverified username.
 
 </div>
 
----
-
-# 🏆 GitHub Trophies
+09 — Contribution Graph
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=7" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=DevPratapSingh&bg_color=0D071A&color=C4B5FD&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&custom_title=Engineering%20Contribution%20Graph" width="96%" alt="Contribution Graph"/>
 
 </div>
 
----
-
-# 🎯 Current Direction
-
-```text
-┌──────────────────────────────────────────────────────────────┐
-│                                                              │
-│  ☁️ Salesforce Administration                                │
-│  ⚙️ Backend & API Engineering                                │
-│  🗄️ SQL & Database Optimization                              │
-│  🧠 Data Structures & Algorithms                             │
-│  🤖 AI / GenAI Application Integration                       │
-│  🚀 Enterprise-Grade Software Development                    │
-│                                                              │
-└──────────────────────────────────────────────────────────────┘
-```
-
----
-
-# 📫 Contact
+10 — Connect
 
 <div align="center">
 
+<a href="https://in.linkedin.com/in/dev-pratap-singh-44ba38270">
+<img src="https://img.shields.io/badge/LinkedIn-Dev%20Pratap%20Singh-5B21B6?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 <a href="mailto:devchauhan9012435623@gmail.com">
-<img src="https://img.shields.io/badge/Email-devchauhan9012435623%40gmail.com-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Email-devchauhan9012435623%40gmail.com-6D28D9?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Location-Noida%2C%20India-4F46E5?style=for-the-badge&logo=googlemaps&logoColor=white" />
-<img src="https://img.shields.io/badge/Status-Open%20to%20Relocate-6D28D9?style=for-the-badge" />
-
-</div>
-
----
-
-<div align="center">
-
-### 💜 Building systems. Solving problems. Growing continuously.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:6d28d9,100:312e81&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&gradient=0,4C1D95,6D28D9,3B1D68,1B103A" width="100%" alt="Footer"/>
 
 </div>
