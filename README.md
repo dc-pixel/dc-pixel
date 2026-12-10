@@ -397,7 +397,7 @@ LLMs • RAG<br/>Embeddings • AI Evaluation
 
 <br/>
 
-GitHub-specific statistics and contribution widgets are intentionally not bound to an unverified username.
+GitHub profile metrics and language distribution, using the verified account username `dc-pixel`.\n\n<img src="https://github-readme-stats.vercel.app/api?username=dc-pixel&show_icons=true&hide_border=true&bg_color=0D071A&title_color=C4B5FD&icon_color=8B5CF6&text_color=DDD6FE&include_all_commits=true" height="165" alt="GitHub Stats"/>\n<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dc-pixel&layout=compact&hide_border=true&bg_color=0D071A&title_color=C4B5FD&text_color=DDD6FE" height="165" alt="Top Languages"/>
 
 </div>
 
@@ -405,7 +405,7 @@ GitHub-specific statistics and contribution widgets are intentionally not bound 
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DevPratapSingh&bg_color=0D071A&color=C4B5FD&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&custom_title=Engineering%20Contribution%20Graph" width="96%" alt="Contribution Graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=dc-pixel&bg_color=0D071A&color=C4B5FD&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&custom_title=Engineering%20Contribution%20Graph" width="96%" alt="Contribution Graph"/>
 
 </div>
 
